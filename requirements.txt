@@ -2,14 +2,14 @@ click==8.1.7
 colorama==0.4.6
 contourpy==1.2.1
 cycler==0.12.1
-fonttools==4.51.0
+fonttools==4.60.2
 joblib==1.4.0
 kiwisolver==1.4.5
 matplotlib==3.8.4
-nltk==3.8.1
+nltk==3.10.4
 numpy==1.26.4
 packaging==24.0
-pillow==11.0.0
+pillow==13.0.0
 pyparsing==3.1.2
 PyQt6==6.7.1
 PyQt6-Qt6==6.7.3
